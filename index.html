@@ -22,7 +22,7 @@ button:focus-visible,input:focus-visible{outline:1px dotted #000;outline-offset:
 <body>
 
 <style>
-.win{max-width:1240px;margin:12px auto;padding:3px;box-shadow:0 24px 60px #0006;display:flex;flex-direction:column;min-height:calc(100vh - 24px)}
+.win{max-width:1240px;margin:12px auto;padding:3px;box-shadow:0 24px 60px #0006;display:flex;flex-direction:column;height:calc(100vh - 24px);min-height:560px}
 .tb{display:flex;align-items:center;gap:8px;padding:4px 6px;color:#fff;background:linear-gradient(90deg,var(--nv),#1084d0);font-weight:700}
 .tb .ic{width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe680,#d69e00 60%,#7a5200);flex:none;animation:spin 12s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -36,11 +36,11 @@ button:focus-visible,input:focus-visible{outline:1px dotted #000;outline-offset:
 <div class="mb"><b><u>A</u>rchivo</b><b><u>E</u>dición</b><b><u>V</u>er</b><b><u>F</u>avoritos</b><b><u>H</u>erramientas</b><b>Ay<u>u</u>da</b></div>
 
 <style>
-.stw{position:relative;flex:1;margin:4px 6px;background:#fff;display:flex;flex-direction:column;min-height:480px}
+.stw{position:relative;flex:1;margin:4px 6px;background:#fff;display:flex;flex-direction:column;min-height:0}
 .pill{position:absolute;top:10px;left:50%;transform:translateX(-50%);z-index:3;display:flex;align-items:center;gap:10px;padding:5px 12px;max-width:calc(100% - 20px);white-space:nowrap}
 .pill b{overflow:hidden;text-overflow:ellipsis}
 .pill small{color:#444}
-.stage{flex:1;overflow:auto;padding:64px clamp(14px,3vw,40px) 120px}
+.stage{flex:1;overflow:auto;padding:64px clamp(14px,3vw,40px) 40px}
 .stage>*{animation:in .35s ease both}
 @keyframes in{from{opacity:0;transform:translateY(8px)}}
 .stage h1{font:400 clamp(32px,5vw,52px)/1.05 Georgia,"Times New Roman",serif;margin:0 0 10px}
@@ -91,7 +91,7 @@ button:focus-visible,input:focus-visible{outline:1px dotted #000;outline-offset:
 .tbd{padding:12px 14px;font:14px/1.45 Tahoma,sans-serif;min-height:230px}
 .tbd p{margin:0 0 8px;text-align:center}
 .tbd ul{margin:0;padding-inline-start:18px}
-.tbd li button{border:0;background:none;padding:3px 0;text-align:start;text-decoration:underline;font:inherit;min-height:28px}
+.tbd li{margin:5px 0}.tbd li button{display:inline;border:0;background:none;padding:0;text-align:start;text-decoration:underline;font:inherit}
 .tc.r .th{background:#c0392b}.tc.r .tbd{background:#ffd9d3}
 .tc.y .th{background:#c9a100}.tc.y .tbd{background:#fff1b8}
 .tc.g .th{background:#2e7d32}.tc.g .tbd{background:#d3efd0}
@@ -113,7 +113,7 @@ button:focus-visible,input:focus-visible{outline:1px dotted #000;outline-offset:
 <style>
 .dockw{padding:0 6px 4px}
 .dock{display:flex;align-items:flex-end;gap:4px;overflow-x:auto;padding:24px 8px 8px;min-height:104px;scroll-snap-type:x proximity}
-.grp{display:flex;align-items:flex-end;gap:4px;padding-inline-end:10px;margin-inline-end:6px;border-inline-end:1px solid var(--d);position:relative}
+.grp{min-width:84px;display:flex;align-items:flex-end;gap:4px;padding-inline-end:10px;margin-inline-end:6px;border-inline-end:1px solid var(--d);position:relative}
 .grp:last-child{border:0}
 .grp>span{position:absolute;top:-18px;left:0;font:11px Tahoma,sans-serif;color:#333;white-space:nowrap}
 .tile{flex:none;width:64px;height:48px;padding:0;display:grid;place-items:center;transition:width .18s ease,height .18s ease;scroll-snap-align:center;overflow:hidden;position:relative}
