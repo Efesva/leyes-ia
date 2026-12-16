@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Leyes de IA en Bolivia</title>
-<meta name="claude:search" content="Enciclopedia interactiva estilo Encarta de los años 90 que compara cuatro proyectos de ley sobre inteligencia artificial en Bolivia. Una tira de miniaturas tipo dock abajo cambia la pieza grande del escenario al pasar el cursor: proyectos, casos de la vida real, ejes del cuadro comparativo, una balanza de ranking y la ley recomendada. Un juez pixelado con peluca guía al lector, dentro de una ventana tipo Windows 95.">
+<title>IA en Bolivia</title>
+<meta name="claude:search" content="Enciclopedia interactiva estilo Encarta de los años 90 que compara cuatro proyectos de ley sobre inteligencia artificial en Bolivia. Una tira de miniaturas tipo dock abajo cambia la pieza grande del escenario al pasar el cursor: proyectos, casos de la vida real, ejes del cuadro comparativo, una balanza de ranking y la ley recomendada. La portada titulada IA en Bolivia abre con tres recuadros en rojo, amarillo y verde. Un juez pixelado con peluca guía al lector, dentro de una ventana tipo Windows 95.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
 <style>
@@ -32,7 +32,7 @@ button:focus-visible,input:focus-visible{outline:1px dotted #000;outline-offset:
 .mb b{font-weight:400;padding:2px 8px}
 </style>
 <div class="win bev ui">
-<div class="tb"><div class="ic"></div><span>Enciclopedia Legislativa 2026 · Inteligencia artificial en Bolivia</span><i class="bev">_</i><i class="bev">□</i><i class="bev">×</i></div>
+<div class="tb"><div class="ic"></div><span>IA en Bolivia · Enciclopedia Legislativa 2026</span><i class="bev">_</i><i class="bev">□</i><i class="bev">×</i></div>
 <div class="mb"><b><u>A</u>rchivo</b><b><u>E</u>dición</b><b><u>V</u>er</b><b><u>F</u>avoritos</b><b><u>H</u>erramientas</b><b>Ay<u>u</u>da</b></div>
 
 <style>
@@ -80,6 +80,22 @@ button:focus-visible,input:focus-visible{outline:1px dotted #000;outline-offset:
 </style>
 
 <style>
+.ttl{text-align:center;font-size:clamp(52px,9vw,96px)!important;margin:0!important}
+.ttl small{font-size:.45em;vertical-align:middle}
+.sl{text-align:center;font:16px Tahoma,sans-serif;margin:4px 0 26px}
+.sl b{color:var(--C)}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:980px;margin:0 auto}
+.tc{padding:0;animation:in .45s ease both;transition:transform .2s}
+.tc:hover{transform:translateY(-4px)}
+.th{padding:6px 10px;color:#fff;font:700 15px Tahoma,sans-serif;text-align:center}
+.tbd{padding:12px 14px;font:14px/1.45 Tahoma,sans-serif;min-height:230px}
+.tbd p{margin:0 0 8px;text-align:center}
+.tbd ul{margin:0;padding-inline-start:18px}
+.tbd li button{border:0;background:none;padding:3px 0;text-align:start;text-decoration:underline;font:inherit;min-height:28px}
+.tc.r .th{background:#c0392b}.tc.r .tbd{background:#ffd9d3}
+.tc.y .th{background:#c9a100}.tc.y .tbd{background:#fff1b8}
+.tc.g .th{background:#2e7d32}.tc.g .tbd{background:#d3efd0}
+@media(max-width:760px){.tri{grid-template-columns:minmax(0,1fr)}.tbd{min-height:0}}
 .rkw{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;align-items:start;margin-top:12px}
 .bal{background:#f8f9fa;border:1px solid #a2a9b1;padding:10px;font:13px Tahoma,sans-serif}
 .bal svg{width:100%;height:auto;display:block}
@@ -96,12 +112,12 @@ button:focus-visible,input:focus-visible{outline:1px dotted #000;outline-offset:
 
 <style>
 .dockw{padding:0 6px 4px}
-.dock{display:flex;align-items:flex-end;gap:4px;overflow-x:auto;padding:22px 8px 8px;scroll-snap-type:x proximity}
+.dock{display:flex;align-items:flex-end;gap:4px;overflow-x:auto;padding:24px 8px 8px;min-height:104px;scroll-snap-type:x proximity}
 .grp{display:flex;align-items:flex-end;gap:4px;padding-inline-end:10px;margin-inline-end:6px;border-inline-end:1px solid var(--d);position:relative}
 .grp:last-child{border:0}
 .grp>span{position:absolute;top:-18px;left:0;font:11px Tahoma,sans-serif;color:#333;white-space:nowrap}
-.tile{flex:none;width:64px;height:48px;padding:0;display:grid;place-items:center;transform-origin:bottom center;transition:transform .18s ease;scroll-snap-align:center;overflow:hidden;position:relative}
-.tile.n1{transform:scale(1.15)}.tile.on{transform:scale(1.35);z-index:2}
+.tile{flex:none;width:64px;height:48px;padding:0;display:grid;place-items:center;transition:width .18s ease,height .18s ease;scroll-snap-align:center;overflow:hidden;position:relative}
+.tile.n1{width:72px;height:54px}.tile.on{width:86px;height:64px}
 .tile.cur{outline:2px solid var(--nv);outline-offset:1px}
 .tile .q{display:grid;grid-template-columns:1fr 1fr;gap:2px;width:34px;height:26px}
 .tile .q i{display:block}
@@ -180,7 +196,7 @@ S.forEach((s,i)=>IT.push({g:'¿Qué pasa si…?',n:s[0],k:'caso',i}));
 E.forEach((e,i)=>IT.push({g:'Cuadro comparativo',n:e[0],k:'eje',i}));
 IT.push({g:'Veredicto',n:'Ranking',k:'rank'},{g:'Veredicto',n:'La ley que conviene',k:'ley'});
 const q4=a=>`<span class="q">${a.map(c=>`<i style="background:${K[c]}"></i>`).join('')}</span>`;
-function thumb(it){if(it.k==='home')return `<span class="q">${ids.map(k=>`<i style="background:${col(k)}"></i>`).join('')}</span>`;
+function thumb(it){if(it.k==='home')return `<span class="tx" style="font:700 11px/1.1 Georgia,serif">IA en<br>Bolivia</span>`;
 if(it.k==='proj')return `<span class="lt" style="background:${col(it.p)}">${it.p}</span>`;
 if(it.k==='caso')return q4(ids.map(k=>S[it.i][2][k][0]));
 if(it.k==='eje')return q4(E[it.i].slice(1).map(c=>c[0]));
@@ -192,7 +208,7 @@ const tiles=[...document.querySelectorAll('.tile')];
 /* stage renderers */
 function vh(){return `<div class="kick">Proyectos</div>`}
 const view={
-home:()=>`<div class="home"><div><div class="kick">Enciclopedia Legislativa 2026</div><h1>Cuatro proyectos de ley para regular la <em>inteligencia artificial</em> en Bolivia</h1><p class="lead">Ninguno basta por sí solo. A es sectorial de educación; B y D son generales con cuatro niveles de riesgo y registro; C se centra en derechos y prácticas prohibidas. Pase el cursor por la tira de abajo para recorrer proyectos, casos, ejes y el veredicto.</p><p class="fine">Basado en el informe técnico del 22 de noviembre de 2026.</p></div><div class="quad">${ids.map(k=>`<div style="background:${col(k)}">${k}</div>`).join('')}</div></div>`,
+home:()=>`<div class="hero"><h1 class="ttl">IA <small>en</small> Bolivia</h1><p class="sl">El comparador de los <b>cuatro</b> proyectos de ley de inteligencia artificial</p><div class="tri">${[['r','¿Qué pasa si…?','Cinco casos de la vida real y lo que haría cada proyecto.',S.map((s,i)=>[s[0],IT.findIndex(t=>t.k==='caso'&&t.i===i)])],['y','Cuadro comparativo','Once ejes, proyecto por proyecto, con el texto de cada artículo.',E.slice(0,6).map((e,i)=>[e[0],IT.findIndex(t=>t.k==='eje'&&t.i===i)]).concat([['y 5 ejes más',IT.findIndex(t=>t.k==='eje'&&t.i===6)]])],['g','Veredicto','Qué proyecto sirve de base y cómo armar una sola ley.',[['Ranking con balanza',IT.findIndex(t=>t.k==='rank')],['La ley que conviene',IT.findIndex(t=>t.k==='ley')]].concat(ids.map(k=>['Ficha del proyecto '+k,IT.findIndex(t=>t.k==='proj'&&t.p===k)]))]].map((c,n)=>`<div class="tc bev ${c[0]}" style="animation-delay:${n*.1}s"><div class="th">${c[1]}</div><div class="tbd"><p>${c[2]}</p><ul>${c[3].map(x=>`<li><button data-go="${x[1]}">${x[0]}</button></li>`).join('')}</ul></div></div>`).join('')}</div><p class="fine" style="text-align:center">Pase el cursor por la tira de abajo o toque un recuadro. Basado en el informe técnico del 22 de noviembre de 2026.</p></div>`,
 proj:it=>{const p=P[it.p];return `<div class="proj"><div class="big bev" style="background-color:${col(it.p)}">${it.p}</div><div><div class="kick">Proyecto ${it.p}</div><h1>${p.t}</h1><p class="lead">${p.s}</p><table class="ib">${p.f.map(r=>`<tr><th>${r[0]}</th><td>${r[1]}</td></tr>`).join('')}</table></div></div>`},
 caso:it=>{const s=S[it.i];return `<div><div class="kick">Simulador de casos</div><h1>${s[1]}</h1><div class="cols">${ids.map(k=>{const r=s[2][k];return `<div class="col ins"><div class="hd" style="background:${col(k)}">Proyecto ${k}</div><span class="v" style="background:${K[r[0]]}">${VL[r[0]]}</span><p>${r[1]}</p></div>`}).join('')}</div><p class="fine">Veredictos: lectura del informe. Artículos citados: del informe.</p></div>`},
 eje:it=>{const e=E[it.i];return `<div><div class="kick">Cuadro comparativo · eje ${it.i+1} de ${E.length}</div><h1>${e[0]}</h1><div class="rows">${ids.map((k,j)=>{const c=e[j+1];return `<div class="rw" style="animation-delay:${j*.07}s"><div class="l bev" style="background:${col(k)}">${k}</div><div class="t" style="border-color:${K[c[0]]}"><b style="color:${K[c[0]]}">${L[c[0]]}</b><br>${c[1]}</div></div>`}).join('')}</div><p class="fine">Colores: lectura sintética del cuadro del informe (sección 4).</p></div>`},
@@ -216,6 +232,7 @@ $('dock').addEventListener('mouseover',e=>{const t=e.target.closest('.tile');if(
 $('dock').addEventListener('mouseleave',()=>mag(-1));
 $('dock').addEventListener('click',e=>{const t=e.target.closest('.tile');if(t){const i=+t.dataset.i;mag(i);show(i);t.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'})}});
 $('dock').addEventListener('focusin',e=>{const t=e.target.closest('.tile');if(t){mag(+t.dataset.i);show(+t.dataset.i)}});
+stage.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){const n=+b.dataset.go;mag(n);show(n);tiles[n].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'})}});
 document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=Math.max(0,Math.min(IT.length-1,cur+(e.key==='ArrowRight'?1:-1)));tiles[n].focus();tiles[n].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'})}});
 
 /* pixel judge sprite */
